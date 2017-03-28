@@ -1,6 +1,6 @@
 In diesem Artikel geht es hauptsächlich darum wie man im Docker-Environment, unter Windows, simple mit IPython auf die API zugreifen kann.
 
-##Der Anfang
+## Der Anfang
 Zunächste sollte gesagt sein, dass vorrausgesetzt wird, dass sowohl der App-Container als auch der Datenabnk-Container läuft und keine Fehler im vorhinein produziert.
 
 Möchte nun beginnen mit der IPython-Shell zu arbeiten, begibt man sich zunächst via CmandPrompt in das Arbeitsverzweichnis (z.B. C:\Users\<username>\django-geomat ) und setzt mit folgendem Befehl die Umgebungsvariablen für die Docker-Container : 
@@ -9,7 +9,7 @@ Möchte nun beginnen mit der IPython-Shell zu arbeiten, begibt man sich zunächs
 ```
 Nun weiß docker auch in diesem Verzeichnis alles über unsere Container.
 
-##Die APP-Container-ID
+## Die APP-Container-ID
 Würden wir nun eine Sehll starten, hätte die Shell keine Verbindung zu Datenbank und wirft einen : 
 ``` OperationalError: [...] ```
 deshalb erschaffen wir ein verbindung zwischen Datenbank-Container und App-Container.
@@ -54,7 +54,7 @@ root@12345678abcd:/app#export DATABASE_URL=postgres://$POSTGRES_USER:$POSTGRES_P
 ```
 Nun ist alles dafür bereit die IPython Shell zu starten.
 
-##IPython starten
+## IPython starten
 Dazu ist nur noch ein Befehl nötig, was dann wie folgt aussieht : 
 ```
 docker exec -it 12345678abcd bash
