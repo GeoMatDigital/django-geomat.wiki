@@ -7,7 +7,7 @@ Des Weiteren unterscheiden wir überordnend in "App-Endpoints" welche die Daten 
 
 ### Detail-Endpoints
 
-Detail-Endpoints werden mit der jeweiligen url aufgerufen wobei ein zusätzlichens `/{id}` angehängt wird. hier bei ist "{id}" logischerweise mit der Datenbank Id des jeweiligen Eintrags zu ersetzen.
+Detail-Endpoints werden mit der jeweiligen url aufgerufen wobei ein zusätzlichens `/{id}` angehängt wird. Hierbei ist "{id}"  mit der Datenbank Id des jeweiligen Eintrags zu ersetzen.
 Die root url der GeoMat-API ist `geomat.uni-frankfurt.de/api`, daran werden die Endpoint-url-zusätze angehängt, wie im Folgenden aufgelistet wird.
 
 Crystalsystem-Detail:
